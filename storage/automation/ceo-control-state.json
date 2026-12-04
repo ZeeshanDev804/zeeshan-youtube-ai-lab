@@ -6,21 +6,21 @@
   "emergencyStopAt": null,
   "emergencyStopClearedAt": null,
   "daily": {
-    "date": "2026-11-30",
+    "date": "2026-12-04",
     "started": 1,
     "completed": 0
   },
   "approvals": {},
   "reservations": {
-    "schedule:USA:2026-11-30-18": {
-      "reservationId": "reservation_1796080281236_4adndx",
-      "key": "schedule:USA:2026-11-30-18",
+    "schedule:EUROPE:2026-12-04-09": {
+      "reservationId": "reservation_1796371830370_fe28yu",
+      "key": "schedule:EUROPE:2026-12-04-09",
       "slot": 1,
-      "region": "USA",
-      "runId": "scheduled-usa-1796080281235",
-      "reservedAt": "2026-11-30T23:11:21.236Z",
+      "region": "EUROPE",
+      "runId": "scheduled-europe-1796371830369",
+      "reservedAt": "2026-12-04T08:10:30.370Z",
       "status": "RESERVED"
     }
   },
-  "updatedAt": "2026-11-30T23:11:21.236Z"
+  "updatedAt": "2026-12-04T08:10:30.371Z"
 }
