@@ -1,10 +1,10 @@
 {
   "dailyCount": 0,
-  "date": "2026-12-04",
-  "lastRun": "2026-12-04T08:10:32.238Z",
+  "date": "2026-12-08",
+  "lastRun": "2026-12-08T12:08:34.836Z",
   "lastStatus": "AUTOMATION_COMPLETED",
-  "lastRunId": "scheduled-europe-1796371830369",
+  "lastRunId": "scheduled-europe-1796731712437",
   "lastRegion": "EUROPE",
   "lastRequestedVideos": 1,
-  "updatedAt": "2026-12-04T08:10:32.238Z"
+  "updatedAt": "2026-12-08T12:08:34.836Z"
 }
