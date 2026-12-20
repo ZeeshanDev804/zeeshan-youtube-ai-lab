@@ -1,10 +1,10 @@
 {
   "dailyCount": 0,
-  "date": "2026-12-17",
-  "lastRun": "2026-12-17T23:05:04.554Z",
+  "date": "2026-12-20",
+  "lastRun": "2026-12-20T23:04:56.549Z",
   "lastStatus": "AUTOMATION_COMPLETED",
-  "lastRunId": "scheduled-usa-1797548703792",
+  "lastRunId": "scheduled-usa-1797807895754",
   "lastRegion": "USA",
   "lastRequestedVideos": 1,
-  "updatedAt": "2026-12-17T23:05:04.554Z"
+  "updatedAt": "2026-12-20T23:04:56.549Z"
 }

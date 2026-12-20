@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T23:05:04.557Z",
+  "updatedAt": "2026-12-20T23:04:56.570Z",
   "jobs": {
     "scheduled-europe-1790266284648": {
       "runId": "scheduled-europe-1790266284648",
@@ -2258,6 +2258,30 @@
         "region": "USA",
         "scheduleSlotId": "USA-2026-12-17-18",
         "reservationKey": "schedule:USA:2026-12-17-18",
+        "requestedVideos": 1,
+        "resultStatus": "AUTOMATION_COMPLETED",
+        "produced": 0,
+        "ready": 0,
+        "review": 0,
+        "blocked": 0,
+        "failed": 0
+      }
+    },
+    "scheduled-usa-1797807895754": {
+      "runId": "scheduled-usa-1797807895754",
+      "topic": "Scheduled automation - USA",
+      "status": "COMPLETED",
+      "currentStage": "COMPLETE",
+      "attempts": {},
+      "startedAt": "2026-12-20T23:04:55.764Z",
+      "updatedAt": "2026-12-20T23:04:56.570Z",
+      "completedAt": "2026-12-20T23:04:56.570Z",
+      "failedAt": null,
+      "lastError": null,
+      "metadata": {
+        "region": "USA",
+        "scheduleSlotId": "USA-2026-12-20-18",
+        "reservationKey": "schedule:USA:2026-12-20-18",
         "requestedVideos": 1,
         "resultStatus": "AUTOMATION_COMPLETED",
         "produced": 0,
