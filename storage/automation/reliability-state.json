@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T23:04:56.570Z",
+  "updatedAt": "2026-12-27T14:14:47.839Z",
   "jobs": {
     "scheduled-europe-1790266284648": {
       "runId": "scheduled-europe-1790266284648",
@@ -2282,6 +2282,54 @@
         "region": "USA",
         "scheduleSlotId": "USA-2026-12-20-18",
         "reservationKey": "schedule:USA:2026-12-20-18",
+        "requestedVideos": 1,
+        "resultStatus": "AUTOMATION_COMPLETED",
+        "produced": 0,
+        "ready": 0,
+        "review": 0,
+        "blocked": 0,
+        "failed": 0
+      }
+    },
+    "scheduled-usa-1798380885632": {
+      "runId": "scheduled-usa-1798380885632",
+      "topic": "Scheduled automation - USA",
+      "status": "COMPLETED",
+      "currentStage": "COMPLETE",
+      "attempts": {},
+      "startedAt": "2026-12-27T14:14:45.635Z",
+      "updatedAt": "2026-12-27T14:14:46.385Z",
+      "completedAt": "2026-12-27T14:14:46.385Z",
+      "failedAt": null,
+      "lastError": null,
+      "metadata": {
+        "region": "USA",
+        "scheduleSlotId": "USA-2026-12-27-09",
+        "reservationKey": "schedule:USA:2026-12-27-09",
+        "requestedVideos": 1,
+        "resultStatus": "AUTOMATION_COMPLETED",
+        "produced": 0,
+        "ready": 0,
+        "review": 0,
+        "blocked": 0,
+        "failed": 0
+      }
+    },
+    "scheduled-middle_east-1798380886390": {
+      "runId": "scheduled-middle_east-1798380886390",
+      "topic": "Scheduled automation - MIDDLE_EAST",
+      "status": "COMPLETED",
+      "currentStage": "COMPLETE",
+      "attempts": {},
+      "startedAt": "2026-12-27T14:14:46.393Z",
+      "updatedAt": "2026-12-27T14:14:47.839Z",
+      "completedAt": "2026-12-27T14:14:47.839Z",
+      "failedAt": null,
+      "lastError": null,
+      "metadata": {
+        "region": "MIDDLE_EAST",
+        "scheduleSlotId": "MIDDLE_EAST-2026-12-27-18",
+        "reservationKey": "schedule:MIDDLE_EAST:2026-12-27-18",
         "requestedVideos": 1,
         "resultStatus": "AUTOMATION_COMPLETED",
         "produced": 0,
