@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:14:47.839Z",
+  "updatedAt": "2026-12-31T09:08:18.980Z",
   "jobs": {
     "scheduled-europe-1790266284648": {
       "runId": "scheduled-europe-1790266284648",
@@ -2330,6 +2330,54 @@
         "region": "MIDDLE_EAST",
         "scheduleSlotId": "MIDDLE_EAST-2026-12-27-18",
         "reservationKey": "schedule:MIDDLE_EAST:2026-12-27-18",
+        "requestedVideos": 1,
+        "resultStatus": "AUTOMATION_COMPLETED",
+        "produced": 0,
+        "ready": 0,
+        "review": 0,
+        "blocked": 0,
+        "failed": 0
+      }
+    },
+    "scheduled-uk-1798708097136": {
+      "runId": "scheduled-uk-1798708097136",
+      "topic": "Scheduled automation - UK",
+      "status": "COMPLETED",
+      "currentStage": "COMPLETE",
+      "attempts": {},
+      "startedAt": "2026-12-31T09:08:17.138Z",
+      "updatedAt": "2026-12-31T09:08:17.735Z",
+      "completedAt": "2026-12-31T09:08:17.735Z",
+      "failedAt": null,
+      "lastError": null,
+      "metadata": {
+        "region": "UK",
+        "scheduleSlotId": "UK-2026-12-31-09",
+        "reservationKey": "schedule:UK:2026-12-31-09",
+        "requestedVideos": 1,
+        "resultStatus": "AUTOMATION_COMPLETED",
+        "produced": 0,
+        "ready": 0,
+        "review": 0,
+        "blocked": 0,
+        "failed": 0
+      }
+    },
+    "scheduled-middle_east-1798708097738": {
+      "runId": "scheduled-middle_east-1798708097738",
+      "topic": "Scheduled automation - MIDDLE_EAST",
+      "status": "COMPLETED",
+      "currentStage": "COMPLETE",
+      "attempts": {},
+      "startedAt": "2026-12-31T09:08:17.742Z",
+      "updatedAt": "2026-12-31T09:08:18.980Z",
+      "completedAt": "2026-12-31T09:08:18.980Z",
+      "failedAt": null,
+      "lastError": null,
+      "metadata": {
+        "region": "MIDDLE_EAST",
+        "scheduleSlotId": "MIDDLE_EAST-2026-12-31-13",
+        "reservationKey": "schedule:MIDDLE_EAST:2026-12-31-13",
         "requestedVideos": 1,
         "resultStatus": "AUTOMATION_COMPLETED",
         "produced": 0,
