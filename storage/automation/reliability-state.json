@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:08:18.980Z",
+  "updatedAt": "2026-12-31T17:11:41.393Z",
   "jobs": {
     "scheduled-europe-1790266284648": {
       "runId": "scheduled-europe-1790266284648",
@@ -2378,6 +2378,30 @@
         "region": "MIDDLE_EAST",
         "scheduleSlotId": "MIDDLE_EAST-2026-12-31-13",
         "reservationKey": "schedule:MIDDLE_EAST:2026-12-31-13",
+        "requestedVideos": 1,
+        "resultStatus": "AUTOMATION_COMPLETED",
+        "produced": 0,
+        "ready": 0,
+        "review": 0,
+        "blocked": 0,
+        "failed": 0
+      }
+    },
+    "scheduled-europe-1798737099318": {
+      "runId": "scheduled-europe-1798737099318",
+      "topic": "Scheduled automation - EUROPE",
+      "status": "COMPLETED",
+      "currentStage": "COMPLETE",
+      "attempts": {},
+      "startedAt": "2026-12-31T17:11:39.322Z",
+      "updatedAt": "2026-12-31T17:11:41.393Z",
+      "completedAt": "2026-12-31T17:11:41.393Z",
+      "failedAt": null,
+      "lastError": null,
+      "metadata": {
+        "region": "EUROPE",
+        "scheduleSlotId": "EUROPE-2026-12-31-18",
+        "reservationKey": "schedule:EUROPE:2026-12-31-18",
         "requestedVideos": 1,
         "resultStatus": "AUTOMATION_COMPLETED",
         "produced": 0,

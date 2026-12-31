@@ -7,7 +7,7 @@
   "emergencyStopClearedAt": null,
   "daily": {
     "date": "2026-12-31",
-    "started": 2,
+    "started": 3,
     "completed": 0
   },
   "approvals": {},
@@ -29,7 +29,16 @@
       "runId": "scheduled-middle_east-1798708097738",
       "reservedAt": "2026-12-31T09:08:17.738Z",
       "status": "RESERVED"
+    },
+    "schedule:EUROPE:2026-12-31-18": {
+      "reservationId": "reservation_1798737099320_3pwrze",
+      "key": "schedule:EUROPE:2026-12-31-18",
+      "slot": 3,
+      "region": "EUROPE",
+      "runId": "scheduled-europe-1798737099318",
+      "reservedAt": "2026-12-31T17:11:39.320Z",
+      "status": "RESERVED"
     }
   },
-  "updatedAt": "2026-12-31T09:08:17.739Z"
+  "updatedAt": "2026-12-31T17:11:39.320Z"
 }
